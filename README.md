@@ -63,11 +63,8 @@ npm run dev
 
 App will be live at http://localhost:3000.
 
----
 
-## 📸 Screenshots
 
-(Add some screenshots/gifs of your app here)
 
 ---
 
